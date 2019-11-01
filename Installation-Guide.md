@@ -13,3 +13,7 @@ You should see a list of available parametres.
 ## Building from Sources
 
 RDF4J Class Builder may be build from the sources by maven. After cloning the source repository, use `mvn package` for building and packaging all the components. The created packages will be available in the `target` folder.
+
+## Acknowledgements
+
+*This work was supported by the Ministry of the Interior of the Czech Republic as a part of the project Integrated platform for analysis of digital data from security incidents VI20172020062.*
