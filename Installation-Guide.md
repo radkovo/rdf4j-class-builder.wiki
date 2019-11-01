@@ -1,3 +1,5 @@
+# rdf4j-class-builder Installation Guide
+
 ## Using the Precompiled Application
 
 RDF4J Class Builder is distributed as platform-independent runnable jar archive:
