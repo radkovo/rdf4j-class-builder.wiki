@@ -36,3 +36,7 @@ java -jar ClassBuilder.jar \
 	-O src/com/example/ontology \
 	-P com.example.ontology \
 ```
+
+## Acknowledgements
+
+*This work was supported by the Ministry of the Interior of the Czech Republic as a part of the project Integrated platform for analysis of digital data from security incidents VI20172020062.*
